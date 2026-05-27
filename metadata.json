@@ -1,0 +1,6 @@
+{
+  "name": "ETech AI",
+  "description": "Futuristic AI learning platform and personal AI assistant presenting systems automation, deep learning algorithms, and hardware prototyping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
